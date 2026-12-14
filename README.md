@@ -2,8 +2,6 @@
 
 Dashboard interaktif untuk memantau produksi polis, cancellation, dan endorsement per bulan, per marketing officer (MO), dan per cabang.
 
-![Dashboard](dashboard.png)
-
 ## Tools
 - Power BI Desktop
 - Power Query (data cleaning)
